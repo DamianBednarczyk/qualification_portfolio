@@ -17,6 +17,14 @@ If you're looking for a specific technology, press Ctrl+F and search for it.
 {:/comment}
 {::comment}comment text{:/comment}
 
+# 2026 (data)
+<br>
+ai
+<img src="https://raw.githubusercontent.com/DamianBednarczyk/qualification_portfolio/main/certs_pngs/2026_12_certificate_understanding_ai_act_datacamp.png" alt="Professional certificate PNG">
+<br>
+ai
+<img src="https://raw.githubusercontent.com/DamianBednarczyk/qualification_portfolio/refs/heads/main/certs_pngs/2026_12_certificate_monetizing_ai_datacamp.png" alt="Professional certificate PNG">
+
 # 2025 (data, ai) 
 
 
